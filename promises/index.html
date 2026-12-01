@@ -1,0 +1,330 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Ahmet & Maryam · Our Promises</title>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@500;600;700;800;900&display=swap" rel="stylesheet">
+<style>:root{color-scheme:light;
+  --navy:#0f2347;--navy-2:#182f5c;--deep:#0a1934;--gold:#d4b46a;--gold-2:#b98a2e;
+  --cream:#fbf9f3;--ink:#14213d;--muted:#4a5672;--line:#eadcb6;--red:#e0453a}
+*{box-sizing:border-box;margin:0;padding:0;min-width:0}
+html{scroll-behavior:smooth;scroll-padding-top:80px}
+body{font-family:"Montserrat","Avenir Next","Segoe UI",Arial,sans-serif;color:var(--ink);background:var(--cream);line-height:1.5;font-size:17px;overflow-x:clip}
+@media(max-width:900px){body{padding-bottom:74px}}
+a{color:inherit}
+img{display:block;max-width:100%}
+.wrap{max-width:1140px;margin:0 auto;padding:0 22px}
+section{padding:72px 0}
+@media(max-width:600px){section{padding:52px 0}.phead{padding:40px 0 36px}.ribbon{margin-bottom:24px;padding:10px 26px}}
+.dark{background:radial-gradient(ellipse at 80% 0%,#1d3a72 0%,var(--navy) 50%,var(--deep) 100%);color:#fff}
+.white{background:#fff;border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+.ribbon{display:block;width:max-content;max-width:100%;margin:0 auto 34px;background:linear-gradient(90deg,#c9a65a,#ecd8a2,#c9a65a);color:var(--navy);font-weight:900;letter-spacing:.04em;font-size:clamp(20px,3.4vw,30px);padding:12px 38px;border-radius:999px;text-transform:uppercase;text-align:center;box-shadow:0 8px 20px rgba(185,138,46,.25)}
+.badge{display:inline-flex;align-items:center;font-size:13px;font-weight:900;letter-spacing:.06em;text-transform:uppercase;padding:6px 13px;border-radius:999px;white-space:nowrap}
+.b-promise{background:var(--gold);color:var(--navy)}
+.b-push{border:2px solid var(--gold);color:var(--gold-2)}
+.dark .b-push{color:var(--gold)}
+.b-big{background:var(--red);color:#fff}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;padding:14px 26px;border-radius:999px;font-weight:900;text-decoration:none;font-size:16px;transition:transform .15s;border:0;cursor:pointer;font-family:inherit;min-height:50px}
+.btn:hover{transform:translateY(-2px)}
+.btn-gold{background:linear-gradient(135deg,#e8cc86,var(--gold-2));color:var(--navy)}
+.btn-ghost{border:2px solid rgba(255,255,255,.8);color:#fff;background:transparent}
+.btn-navy{background:var(--navy);color:var(--gold)}
+
+/* top nav */
+.nav{position:sticky;top:0;z-index:40;background:rgba(10,25,52,.96);backdrop-filter:blur(8px);border-bottom:1px solid rgba(212,180,106,.3)}
+.nav .wrap{display:grid;grid-template-columns:1fr auto 1fr;align-items:center;height:66px;gap:14px}
+.nav .brand{justify-self:start}.nav .pill{justify-self:end;min-width:128px;text-align:center}
+.brand{color:#fff;font-weight:900;letter-spacing:.03em;text-decoration:none;font-size:16px;white-space:nowrap}
+.brand span{color:var(--gold)}
+.tabs{display:flex;gap:6px}
+.tabs a{color:#dfe5f2;text-decoration:none;font-size:14.5px;font-weight:800;padding:10px 14px;border-radius:999px;white-space:nowrap}
+.tabs a:hover{color:var(--gold)}
+.tabs a.on{background:var(--gold);color:var(--navy)}
+.pill{font-size:13px;font-weight:900;color:var(--navy);background:var(--gold);padding:7px 12px;border-radius:999px;white-space:nowrap}
+@media(max-width:900px){.tabs{display:none}.nav .wrap{grid-template-columns:1fr auto}}
+/* bottom tab bar on phones */
+.bar{display:none}
+@media(max-width:900px){
+  .bar{display:grid;grid-template-columns:repeat(5,1fr);position:fixed;left:0;right:0;bottom:0;z-index:50;background:var(--deep);border-top:2px solid var(--gold);padding:6px 4px calc(6px + env(safe-area-inset-bottom))}
+  .bar a{display:flex;flex-direction:column;align-items:center;gap:3px;text-decoration:none;color:#b7c3dc;font-size:11px;text-align:center;line-height:1.1;font-weight:800;padding:6px 2px;border-radius:12px}
+  .bar a svg{width:24px;height:24px;fill:currentColor}
+  .bar a.on{color:var(--navy);background:var(--gold)}
+}
+
+/* page header for inner pages */
+.phead{background:radial-gradient(ellipse at 20% 0%,#1d3a72 0%,var(--navy) 50%,var(--deep) 100%);color:#fff;text-align:center;padding:54px 0 50px;border-bottom:5px solid var(--gold)}
+.phead h1{font-size:clamp(40px,7vw,72px);font-weight:900;line-height:1}
+.phead h1 span{color:var(--gold)}
+.phead p{margin-top:14px;font-size:clamp(17px,2.4vw,21px);color:#c9d3e8;font-weight:600}
+.jump{display:flex;gap:8px;justify-content:center;flex-wrap:wrap;margin-top:24px}
+.jump a{border:2px solid rgba(212,180,106,.6);color:#fff;text-decoration:none;font-weight:800;font-size:15px;padding:9px 16px;border-radius:999px}
+.jump a:hover{background:var(--gold);color:var(--navy)}
+
+/* next-page footer card */
+.next{display:flex;justify-content:center;gap:14px;flex-wrap:wrap;padding:56px 22px;background:var(--cream)}
+footer{background:var(--deep);color:#9fb0d0;text-align:center;padding:26px 20px;font-size:14px}
+footer b{color:var(--gold)}
+
+.reveal{opacity:0;transform:translateY(24px);transition:opacity .6s ease,transform .6s ease}
+.reveal.in{opacity:1;transform:none}
+@media (prefers-reduced-motion:reduce){.reveal{opacity:1;transform:none;transition:none}html{scroll-behavior:auto}.btn:hover{transform:none}}
+:focus-visible{outline:3px solid var(--gold);outline-offset:2px}
+
+/* label key */
+.key{display:grid;grid-template-columns:1fr 1fr;gap:14px;max-width:900px;margin:0 auto}
+@media(max-width:640px){.key{grid-template-columns:1fr}.key div{flex-direction:column;gap:8px}}
+.key div{background:#fff;border:2px solid var(--line);border-radius:18px;padding:16px 18px;display:flex;flex-direction:column;gap:8px;align-items:flex-start}
+.key .badge{flex:none;margin-top:2px}
+.key p{font-size:15.5px;color:var(--muted);font-weight:600;line-height:1.4}
+.key p b{display:block;color:var(--navy);font-size:17px;font-weight:900}
+.keyband{background:var(--cream);padding:28px 0 6px}
+.keyband h2{text-align:center;font-size:15px;font-weight:900;letter-spacing:.1em;text-transform:uppercase;color:var(--gold-2);margin-bottom:12px}
+
+/* image placeholder */
+.ph{display:grid;place-items:center;text-align:center;background:repeating-linear-gradient(45deg,#eef1f7 0 14px,#e4e8f1 14px 28px);border:3px dashed #9fb0d0;border-radius:18px;color:#4a5672;font-weight:800;font-size:15px;padding:16px;aspect-ratio:4/3}
+.ph b{display:block;color:var(--navy);font-size:17px;font-weight:900;margin-bottom:4px}
+.ph svg{width:40px;height:40px;fill:#9fb0d0;margin:0 auto 8px;display:block}
+.dark .ph{background:repeating-linear-gradient(45deg,#1b3263 0 14px,#16295a 14px 28px);border-color:rgba(212,180,106,.6);color:#c9d3e8}
+.dark .ph b{color:var(--gold)}
+
+/* 3D icons & flags */
+.emo{width:48px;height:48px;object-fit:contain;display:block;filter:drop-shadow(0 6px 8px rgba(0,0,0,.25))}
+.flag{width:44px;height:33px;object-fit:cover;border-radius:6px;box-shadow:0 3px 8px rgba(0,0,0,.25);display:block}
+
+/* big reveal lock */
+.lockbox{position:relative;overflow:hidden;background:radial-gradient(ellipse at 50% 0%,#1d3a72,var(--navy) 55%,var(--deep));border:4px solid var(--gold);border-radius:28px;padding:34px 22px 30px;text-align:center;color:#fff;box-shadow:0 24px 50px rgba(15,35,71,.25);max-width:760px;margin:0 auto}
+.lockbox::before{content:"";position:absolute;inset:-40%;background:conic-gradient(from 0deg,transparent 0 70%,rgba(212,180,106,.18) 80%,transparent 90%);animation:spin 6s linear infinite}
+@keyframes spin{to{transform:rotate(1turn)}}
+.lockbox>*{position:relative}
+.lockbox .emo{width:96px;height:96px;margin:0 auto 6px;animation:shake 2.6s ease-in-out infinite}
+@keyframes shake{0%,80%,100%{transform:rotate(0)}84%{transform:rotate(-10deg)}88%{transform:rotate(10deg)}92%{transform:rotate(-6deg)}96%{transform:rotate(4deg)}}
+.lockbox h2{font-size:clamp(30px,5.4vw,50px);font-weight:900;line-height:1;text-transform:uppercase}
+.lockbox h2 span{color:var(--gold)}
+.lockbox p{margin-top:10px;color:#c9d3e8;font-weight:700;font-size:17px}
+.lockbox .when{display:inline-block;margin-top:14px;background:rgba(255,255,255,.08);border:1px solid rgba(212,180,106,.5);border-radius:999px;padding:7px 16px;font-weight:900;font-size:14px;color:var(--gold)}
+.lcd{display:flex;gap:9px;justify-content:center;margin-top:18px}
+.lcd div{background:var(--gold);color:var(--navy);border-radius:14px;width:clamp(62px,14vw,84px);padding:9px 4px 7px;box-shadow:0 6px 0 var(--gold-2)}
+.lcd b{display:block;font-size:clamp(28px,5.4vw,40px);font-weight:900;line-height:1;font-variant-numeric:tabular-nums}
+.lcd small{font-size:11px;font-weight:900;letter-spacing:.06em;text-transform:uppercase}
+@media (prefers-reduced-motion:reduce){.lockbox::before,.lockbox .emo{animation:none}}
+</style></head><body>
+<nav class="nav"><div class="wrap"><a class="brand" href="/" target="_top">AHMET <span>&amp;</span> MARYAM</a><div class="tabs"><a href="/" target="_top" class="">Home</a><a href="/about/" target="_top" class="">About Us</a><a href="/promises/" target="_top" class="on">Our Promises</a><a href="/plans/" target="_top" class="">Our Plans</a><a href="/ideas/" target="_top" class="">Idea Wall</a></div><span class="pill" id="daysPill">Vote 7 Dec, 2:30</span></div></nav>
+<style>
+.pr-row{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.05fr);gap:46px;align-items:center}
+.pr-row.flip>.vis{order:2}
+@media(max-width:860px){.pr-row{grid-template-columns:1fr;gap:24px}.pr-row>.vis,.pr-row.flip>.vis{order:2}.boxill{max-width:240px}}
+.pr-row h2{font-size:clamp(36px,5.6vw,58px);font-weight:900;line-height:1;color:var(--navy);margin:14px 0 12px;text-transform:uppercase}
+.pr-row h2 span{color:var(--gold-2)}
+.dark .pr-row h2{color:#fff}.dark .pr-row h2 span{color:var(--gold)}
+.what{font-size:clamp(19px,2.4vw,22px);font-weight:700;color:var(--muted);line-height:1.4}
+.dark .what{color:#c9d3e8}
+.how{list-style:none;margin-top:18px;display:grid;gap:10px}
+.how li{position:relative;padding-left:40px;font-size:17.5px;font-weight:700;line-height:1.35}
+.how li b{color:var(--gold-2)}
+.dark .how li b{color:var(--gold)}
+.how li::before{counter-increment:s;content:counter(s);position:absolute;left:0;top:-1px;width:28px;height:28px;border-radius:50%;background:var(--navy);color:var(--gold);font-weight:900;font-size:14px;display:grid;place-items:center}
+.dark .how li::before{background:var(--gold);color:var(--navy)}
+.how{counter-reset:s}
+
+.up-head{text-align:center;max-width:680px;margin:0 auto 30px}
+.up-head h2{font-size:clamp(36px,5.6vw,58px);font-weight:900;line-height:1;color:#fff;margin:14px 0 10px;text-transform:uppercase}
+.up-head h2 span{color:var(--gold)}
+.upg{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:16px}
+@media(max-width:900px){.upg{grid-template-columns:1fr 1fr}}
+.ug{background:rgba(255,255,255,.07);border:2px solid rgba(212,180,106,.45);border-radius:22px;padding:24px 18px;text-align:center;transition:transform .2s}
+.ug:hover{transform:translateY(-4px) rotate(-1deg)}
+.ugi{display:flex;justify-content:center;gap:4px;margin-bottom:12px}
+.ugi .emo{width:72px;height:72px}
+.ugi .emo+.emo{margin-left:-14px}
+.ug h3{font-size:clamp(18px,2.2vw,22px);font-weight:900;line-height:1.1;color:#fff}
+.ug p{margin-top:6px;color:#c9d3e8;font-weight:700;font-size:15px}
+@media(max-width:480px){.ug{padding:18px 12px}.ugi .emo{width:56px;height:56px}}
+/* departments visual */
+.depts{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+.dept{background:var(--navy);color:#fff;border-radius:20px;padding:20px 18px;display:flex;flex-direction:column;gap:8px;border:2px solid transparent}
+.dept .emo{width:54px;height:54px}
+.dept b{font-size:22px;font-weight:900}
+.dept small{color:#c9d3e8;font-size:14.5px;font-weight:700;line-height:1.3}
+.dept small i{font-style:normal;color:var(--gold)}
+.rep{grid-column:1/-1;background:var(--gold);color:var(--navy);border-radius:16px;padding:14px 16px;font-weight:900;font-size:16px;display:flex;gap:10px;align-items:center}
+.rep .emo{width:40px;height:40px;flex:none}
+
+/* events tickets */
+.tix{display:grid;gap:12px;max-width:440px;margin:0 auto;width:100%}
+.tk{display:grid;grid-template-columns:76px 1fr;background:#fff;border-radius:16px;overflow:hidden;box-shadow:0 12px 26px rgba(0,0,0,.25)}
+.tk .l{background:var(--gold);display:grid;place-items:center}
+.tk .l .emo{width:46px;height:46px}
+.tk .r{padding:14px 16px;border-left:2px dashed var(--line)}
+.tk b{display:block;color:var(--navy);font-size:20px;font-weight:900}
+.tk small{color:var(--muted);font-weight:700;font-size:14px}
+
+/* suggestion box */
+.boxill{max-width:340px;margin:0 auto;width:100%}
+.boxill svg{width:100%;height:auto;display:block;filter:drop-shadow(0 20px 26px rgba(15,35,71,.25))}
+
+/* monthly updates */
+.months{display:grid;gap:12px;max-width:460px;margin:0 auto;width:100%}
+.mo{display:grid;grid-template-columns:70px 1fr;gap:14px;align-items:center;background:rgba(255,255,255,.08);border:2px solid rgba(212,180,106,.45);border-radius:18px;padding:12px}
+.mo .cal{background:#fff;border-radius:12px;overflow:hidden;text-align:center}
+.mo .cal span{display:block;background:var(--red);color:#fff;font-weight:900;font-size:12px;padding:3px 0}
+.mo .cal b{display:block;color:var(--navy);font-size:24px;font-weight:900;padding:4px 0}
+.mo p{color:#fff;font-weight:800;font-size:16.5px}
+.mo p small{display:block;color:#c9d3e8;font-weight:600;font-size:14px}
+
+/* poll */
+.poll{background:#fff;border:3px solid var(--gold);border-radius:22px;padding:22px;max-width:460px;margin:0 auto;width:100%;box-shadow:0 20px 40px rgba(15,35,71,.15)}
+.poll h4 .emo{width:34px;height:34px;display:inline-block;vertical-align:middle;margin-right:6px}
+.poll h4{font-size:20px;font-weight:900;color:var(--navy);margin-bottom:14px}
+.opt{position:relative;background:var(--cream);border-radius:12px;overflow:hidden;margin-top:10px}
+.opt i{position:absolute;inset:0 auto 0 0;background:linear-gradient(90deg,#ecd8a2,var(--gold));border-radius:12px}
+.opt span{position:relative;display:flex;justify-content:space-between;padding:12px 14px;font-weight:900;color:var(--navy)}
+.poll small{display:block;margin-top:12px;color:var(--muted);font-weight:700;font-size:13px;text-align:center}
+</style>
+
+<header class="phead">
+  <div class="wrap">
+    <h1>Our <span>Promises</span></h1>
+    <p>What we <b>will</b> do if you vote for us.</p>
+    <div class="jump"><a href="#departments">Departments</a><a href="#events">Events</a><a href="#box">Suggestion box</a><a href="#updates">Updates</a><a href="#polls">Polls</a></div>
+  </div>
+</header>
+<div class="keyband"><div class="wrap"><h2>What do the labels mean?</h2><div class="key">
+<div><span class="badge b-promise">We promise</span><p><b>We will do this.</b>If we win, the Student Council can make this happen.</p></div>
+<div><span class="badge b-push">We'll ask the school</span><p><b>We'll fight for this.</b>It needs the school's OK, so we'll ask and push hard, but we can't guarantee it.</p></div>
+</div></div></div>
+
+<section id="departments">
+  <div class="wrap pr-row">
+    <div class="reveal">
+      <span class="badge b-promise">We promise</span>
+      <h2>Student <span>Departments</span></h2>
+      <p class="what">Teams of students who plan school events. <b>Anyone</b> can join, even if you're not on Student Council.</p>
+      <ul class="how">
+        <li>Pick the team you like: <b>Sports, Arts, Wellbeing or Education</b></li>
+        <li>Meet with others who love the same thing</li>
+        <li>Plan real events, like <b>tournaments and concerts</b></li>
+      </ul>
+    </div>
+    <div class="vis depts reveal">
+      <div class="dept"><img class="emo" src="https://cdn.jsdelivr.net/gh/microsoft/fluentui-emoji@main/assets/Soccer%20ball/3D/soccer_ball_3d.png" alt="" loading="lazy"><b>Sports</b><small>Plans <i>tournaments</i></small></div>
+      <div class="dept"><img class="emo" src="https://cdn.jsdelivr.net/gh/microsoft/fluentui-emoji@main/assets/Artist%20palette/3D/artist_palette_3d.png" alt="" loading="lazy"><b>Arts</b><small>Art, dance &amp; music. Plans <i>concerts</i></small></div>
+      <div class="dept"><img class="emo" src="https://cdn.jsdelivr.net/gh/microsoft/fluentui-emoji@main/assets/Red%20heart/3D/red_heart_3d.png" alt="" loading="lazy"><b>Wellbeing</b><small>Ideas to make school a happier place</small></div>
+      <div class="dept"><img class="emo" src="https://cdn.jsdelivr.net/gh/microsoft/fluentui-emoji@main/assets/Graduation%20cap/3D/graduation_cap_3d.png" alt="" loading="lazy"><b>Education</b><small>Ideas to help with learning</small></div>
+      <div class="rep"><img class="emo" src="https://cdn.jsdelivr.net/gh/microsoft/fluentui-emoji@main/assets/Busts%20in%20silhouette/3D/busts_in_silhouette_3d.png" alt="" loading="lazy">Every team gets a council member who takes your ideas straight to the Student Council.</div>
+    </div>
+  </div>
+</section>
+
+
+
+
+<section id="reveal" class="dark" style="padding:56px 0">
+  <div class="wrap"><div class="lockbox reveal"><img class="emo" src="https://cdn.jsdelivr.net/gh/microsoft/fluentui-emoji@main/assets/Locked/3D/locked_3d.png" alt="" loading="lazy"><h2>Big ideas <span>unlock soon</span></h2>
+<p>Our biggest ideas are locked until reveal day.</p>
+<span class="when">Monday 7 December · 11:00</span>
+<div class="lcd" data-reveal="2026-12-07T11:00:00+09:00"><div><b>-</b><small>Days</small></div><div><b>--</b><small>Hours</small></div><div><b>--</b><small>Mins</small></div><div><b>--</b><small>Secs</small></div></div></div></div>
+</section>
+
+<section id="events">
+  <div class="wrap pr-row flip">
+    <div class="vis tix reveal">
+      <div class="tk"><div class="l"><img class="emo" src="https://cdn.jsdelivr.net/gh/microsoft/fluentui-emoji@main/assets/Cupcake/3D/cupcake_3d.png" alt="" loading="lazy"></div><div class="r"><b>Bake sales</b><small>Run by students</small></div></div>
+      <div class="tk"><div class="l"><img class="emo" src="https://cdn.jsdelivr.net/gh/microsoft/fluentui-emoji@main/assets/Trophy/3D/trophy_3d.png" alt="" loading="lazy"></div><div class="r"><b>Competitions</b><small>Planned by students</small></div></div>
+      <div class="tk"><div class="l"><img class="emo" src="https://cdn.jsdelivr.net/gh/microsoft/fluentui-emoji@main/assets/Money%20bag/3D/money_bag_3d.png" alt="" loading="lazy"></div><div class="r"><b>Fundraisers</b><small>Organised by students</small></div></div>
+    </div>
+    <div class="reveal">
+      <span class="badge b-promise">We promise</span>
+      <h2>More <span>student-led</span> events</h2>
+      <p class="what">More events at school, planned and run by <b>students</b>, not just teachers.</p>
+      <ul class="how">
+        <li>Bring us your event idea</li>
+        <li>We help you plan it with the council</li>
+        <li>You run it with your friends</li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+<section id="box">
+  <div class="wrap pr-row">
+    <div class="vis boxill reveal">
+      <svg viewBox="0 0 300 260" role="img" aria-label="Illustration of a suggestion box with notes going in">
+        <ellipse cx="150" cy="248" rx="120" ry="9" fill="#0a1934" opacity=".2"/>
+        <rect x="40" y="90" width="220" height="150" rx="14" fill="#0f2347" stroke="#d4b46a" stroke-width="5"/>
+        <rect x="40" y="90" width="220" height="34" rx="10" fill="#182f5c"/>
+        <rect x="100" y="100" width="100" height="12" rx="6" fill="#050d1f"/>
+        <text x="150" y="190" text-anchor="middle" font-family="Montserrat,Arial,sans-serif" font-weight="900" font-size="24" fill="#d4b46a" textLength="150" lengthAdjust="spacingAndGlyphs">IDEAS BOX</text>
+        <text x="150" y="216" text-anchor="middle" font-family="Montserrat,Arial,sans-serif" font-weight="700" font-size="13" fill="#c9d3e8">no names needed</text>
+        <g transform="rotate(-8 120 60)"><rect x="92" y="22" width="60" height="70" rx="6" fill="#fff" stroke="#eadcb6" stroke-width="2"/><rect x="102" y="36" width="40" height="5" rx="2" fill="#d4b46a"/><rect x="102" y="48" width="32" height="5" rx="2" fill="#d4b46a"/><rect x="102" y="60" width="36" height="5" rx="2" fill="#d4b46a"/></g>
+        <g transform="rotate(10 185 50)"><rect x="160" y="10" width="56" height="66" rx="6" fill="#fbe9b5" stroke="#d4b46a" stroke-width="2"/><rect x="170" y="24" width="36" height="5" rx="2" fill="#0f2347"/><rect x="170" y="36" width="28" height="5" rx="2" fill="#0f2347"/></g>
+      </svg>
+    </div>
+    <div class="reveal">
+      <span class="badge b-promise">We promise</span>
+      <h2>Anonymous <span>suggestion box</span></h2>
+      <p class="what">Got an idea or a worry? Share it <b>without your name</b>. Nobody will know it was you.</p>
+      <ul class="how">
+        <li>A box at school <b>and</b> an online version</li>
+        <li>We read every suggestion</li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+<section id="updates" class="dark">
+  <div class="wrap pr-row flip">
+    <div class="vis months reveal">
+      <div class="mo"><div class="cal"><span>MONTH 1</span><b>01</b></div><p>What we worked on<small>The projects we started</small></p></div>
+      <div class="mo"><div class="cal"><span>MONTH 2</span><b>02</b></div><p>What we finished<small>The goals we reached</small></p></div>
+      <div class="mo"><div class="cal"><span>MONTH 3</span><b>03</b></div><p>What's coming next<small>Our plans for next month</small></p></div>
+    </div>
+    <div class="reveal">
+      <span class="badge b-promise">We promise</span>
+      <h2>Monthly <span>updates</span></h2>
+      <p class="what">Every month we'll tell you exactly what the council did, so you can check we keep our promises.</p>
+      <ul class="how">
+        <li>Through <b>announcements, posters</b> and the school website</li>
+        <li>No disappearing after the election</li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+<section id="polls">
+  <div class="wrap pr-row">
+    <div class="vis poll reveal" aria-label="Example poll">
+      <h4><img class="emo" src="https://cdn.jsdelivr.net/gh/microsoft/fluentui-emoji@main/assets/Ballot%20box%20with%20ballot/3D/ballot_box_with_ballot_3d.png" alt="" loading="lazy"> Which event should we do next?</h4>
+      <div class="opt"><i style="width:48%"></i><span>Sports tournament<b>48%</b></span></div>
+      <div class="opt"><i style="width:31%"></i><span>Talent show<b>31%</b></span></div>
+      <div class="opt"><i style="width:21%"></i><span>Movie night<b>21%</b></span></div>
+      <small>Example poll, not real results</small>
+    </div>
+    <div class="reveal">
+      <span class="badge b-promise">We promise</span>
+      <h2>You <span>vote</span> on it</h2>
+      <p class="what">Regular polls where <b>you</b> choose events, activities and changes at school.</p>
+      <ul class="how">
+        <li>Everyone gets a say, not just the council</li>
+        <li>The most popular ideas go first</li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+<div class="next"><a class="btn btn-navy" href="/plans/" target="_top">Next: Our Plans &rarr;</a></div>
+<footer>Two Leaders, <b>One Vision</b> · Vote Ahmet &amp; Maryam on Monday 7 December, 2:30 pm</footer>
+<nav class="bar" aria-label="Pages"><a href="/" target="_top" class=""><svg viewBox="0 0 24 24"><path d="M12 3 2 12h3v8h5v-5h4v5h5v-8h3z"/></svg>Home</a><a href="/about/" target="_top" class=""><svg viewBox="0 0 24 24"><path d="M16 11a3 3 0 1 0 0-6 3 3 0 0 0 0 6zm-8 0a3 3 0 1 0 0-6 3 3 0 0 0 0 6zm0 2c-2.3 0-7 1.2-7 3.5V19h14v-2.5C15 14.2 10.3 13 8 13zm8 0c-.3 0-.6 0-1 .1 1.2.8 2 1.9 2 3.4V19h6v-2.5c0-2.3-4.7-3.5-7-3.5z"/></svg>About Us</a><a href="/promises/" target="_top" class="on"><svg viewBox="0 0 24 24"><path d="M9.5 16.2 5.3 12l-1.4 1.4 5.6 5.6 11-11-1.4-1.4z"/></svg>Our Promises</a><a href="/plans/" target="_top" class=""><svg viewBox="0 0 24 24"><path d="M12 2 9.2 8.6 2 9.2l5.5 4.7L5.8 21 12 17.3 18.2 21l-1.7-7.1L22 9.2l-7.2-.6z"/></svg>Our Plans</a><a href="/ideas/" target="_top" class=""><svg viewBox="0 0 24 24"><path d="M9 21h6v-1H9v1zm3-19a7 7 0 0 0-4 12.7V17h8v-2.3A7 7 0 0 0 12 2z"/></svg>Idea Wall</a></nav>
+<script>
+{
+  try{const io=new IntersectionObserver(es=>es.forEach(x=>{if(x.isIntersecting){x.target.classList.add("in");io.unobserve(x.target)}}),{threshold:.1});
+  document.querySelectorAll(".reveal").forEach(el=>io.observe(el))}catch(e){document.querySelectorAll(".reveal").forEach(el=>el.classList.add("in"))}
+  document.querySelectorAll(".lcd").forEach(el=>{const T=new Date(el.dataset.reveal),bs=el.querySelectorAll("b"),pad=n=>String(n).padStart(2,"0");
+    const f=()=>{let s=Math.floor((T-Date.now())/1000);if(s<=0){el.outerHTML='<p style="color:#d4b46a;font-size:22px">Unlocking now. Refresh in a minute!</p>';return false}
+      const d=Math.floor(s/86400);s-=d*86400;const h=Math.floor(s/3600);s-=h*3600;const m=Math.floor(s/60);s-=m*60;
+      [String(d),pad(h),pad(m),pad(s)].forEach((v,i)=>{if(bs[i].textContent!==v)bs[i].textContent=v});return true};
+    if(f()){const t=setInterval(()=>{if(!f())clearInterval(t)},1000)}});
+  const ms=new Date("2026-12-07T14:30:00+09:00")-Date.now(),d=Math.round(Date.UTC(2026,11,7)/86400000)-Math.floor((Date.now()+9*3600000)/86400000),p=document.getElementById("daysPill");
+  if(ms<=0)p.textContent="Thanks for voting!";else if(d<=0)p.textContent="Vote today, 2:30!";else if(d===1)p.textContent="Vote tomorrow!";else p.textContent=d+" days to vote";
+}
+</script>
+</body></html>
